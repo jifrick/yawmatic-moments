@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f0f10" />
+    <meta name="description" content="Create a beautiful event poster and matching agenda for free. Yawmatic Moments keeps your work on your device." />
+    <title>Yawmatic Moments — make the moment yours</title>
+    <link rel="icon" type="image/png" href="/logo_y_only.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <a class="skip-link" href="#maker">Skip to the maker</a>
+    <header class="site-header">
+      <div class="shell nav">
+        <a class="brand" href="#top" aria-label="Yawmatic Moments home">
+          <svg class="brand-icon" viewBox="0 0 32 32" aria-hidden="true"><circle class="brand-ring" cx="16" cy="16" r="12"/><circle cx="24.48" cy="7.52" r="1.8" fill="#FF5A1F"/><image href="/logo_y_only.png" x="10" y="8.75" width="12" height="14.5"/></svg>
+          <span>moments<span class="brand-dot">.</span></span>
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="#maker">Create an event</a>
+          <a href="#how">How it works</a>
+          <a class="parent-link" href="https://www.yawmatic.online/work">by Yawmatic <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+    <main id="top">
+      <section class="hero">
+        <div class="shell hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow"><span class="spark" aria-hidden="true"></span> A FREE TOOL BY YAWMATIC</span>
+            <h1>Make the moment<br /><em>yours.</em></h1>
+            <p>Design an event poster and a matching agenda in one calm workspace. Your details, your style, ready to share.</p>
+            <a class="button button-primary" href="#maker">Create your event <span aria-hidden="true">↗</span></a>
+            <span class="hero-footnote">No account. No credits. No fuss.</span>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="hero-sheet">
+              <span class="hero-sheet-kicker">THE MOMENT IS HERE</span>
+              <strong>Make room<br />for something<br /><i>memorable.</i></strong>
+              <div><span>YOUR EVENT<br />YOUR STORY</span><span>01 / 03</span></div>
+            </div>
+            <span class="hero-sticker">Made for the moments<br />that matter <b>✳</b></span>
+          </div>
+        </div>
+      </section>
+      <section id="how" class="how-strip" aria-label="How it works"><div class="shell how-inner">
+        <span><b>01</b> Tell your story</span><span><b>02</b> Choose your look</span><span><b>03</b> Download & share</span>
+      </div></section>
+      <section id="maker" class="maker-section">
+        <div class="shell">
+          <div class="section-intro">
+            <div><span class="section-kicker">THE EVENT MAKER</span><h2>Let's make it happen.</h2><p>Start with the essentials. Your design updates as you go.</p></div>
+            <span class="privacy-pill">Private by design <span aria-hidden="true">✳</span></span>
+          </div>
+          <div class="maker-grid">
+            <form id="event-form" class="editor" novalidate>
+              <div class="editor-section">
+                <span class="step">01 / EVENT DETAILS</span><h3>The occasion</h3><p class="section-help">What are people coming together for?</p>
+                <div class="field-grid">
+                  <div class="field full"><label for="title">Event title <em>*</em></label><input id="title" name="title" maxlength="100" required placeholder="e.g. The Future Makers Meetup" /></div>
+                  <div class="field"><label for="organizer">Organized by <em>*</em></label><input id="organizer" name="organizer" maxlength="70" required placeholder="Your brand or community" /></div>
+                  <div class="field"><label for="category">Event type</label><select id="category" name="category"><option value="Gathering">Gathering</option><option>Workshop</option><option>Launch</option><option>Conference</option><option>Celebration</option><option>Community event</option><option>Other</option></select></div>
+                  <div class="field"><label for="date">Date <em>*</em></label><input id="date" name="date" type="date" required /></div>
+                  <div class="field"><label for="startTime">Start time <em>*</em></label><input id="startTime" name="startTime" type="time" required /></div>
+                  <div class="field"><label for="endTime">End time</label><input id="endTime" name="endTime" type="time" /></div>
+                  <div class="field"><label for="timezone">Time zone</label><input id="timezone" name="timezone" maxlength="50" placeholder="Asia/Kolkata" /><small>Shown as a label. Times are entered in this zone.</small></div>
+                  <div class="field full"><label for="description">Short description</label><textarea id="description" name="description" maxlength="240" rows="3" placeholder="One sentence about why this event matters."></textarea></div>
+                </div>
+              </div>
+              <div class="editor-section">
+                <span class="step">02 / PLACE & PEOPLE</span><h3>Where to find you</h3><p class="section-help">Make the next step easy for your guests.</p>
+                <div class="field-grid">
+                  <div class="field full"><label for="locationType">Location type</label><select id="locationType" name="locationType"><option value="venue">In person</option><option value="online">Online</option></select></div>
+                  <div class="field full" id="venue-field"><label for="venue">Venue <em>*</em></label><input id="venue" name="venue" maxlength="100" placeholder="e.g. The Studio, Kochi" /></div>
+                  <div class="field full" id="online-field" hidden><label for="onlineLink">Meeting or registration link <em>*</em></label><input id="onlineLink" name="onlineLink" type="url" maxlength="300" placeholder="https://..." /></div>
+                  <div class="field full"><label for="locationNote">Address or location note</label><input id="locationNote" name="locationNote" maxlength="120" placeholder="Optional address, room, or access note" /></div>
+                  <div class="field"><label for="contact">Contact</label><input id="contact" name="contact" maxlength="100" placeholder="Email, phone, or social handle" /></div>
+                  <div class="field"><label for="callToAction">Call to action</label><input id="callToAction" name="callToAction" maxlength="42" placeholder="Join us" /></div>
+                </div>
+              </div>
+              <div class="editor-section">
+                <span class="step">03 / AGENDA</span><h3>The flow of the day</h3><p class="section-help">Add activities in order. The PDF includes a matching agenda.</p>
+                <div id="agenda-list" class="agenda-list"></div>
+                <button class="add-row" id="add-agenda" type="button"><span aria-hidden="true">＋</span> Add an agenda item</button>
+              </div>
+              <div class="editor-section">
+                <span class="step">04 / DESIGN</span><h3>Make it yours</h3><p class="section-help">Choose a direction, then bring your own visual identity.</p>
+                <div class="template-grid" role="group" aria-label="Poster style">
+                  <button type="button" class="template-option selected" data-template="editorial" aria-pressed="true"><span class="template-swatch editorial-swatch"></span><strong>Editorial</strong><small>Open & thoughtful</small></button>
+                  <button type="button" class="template-option" data-template="night" aria-pressed="false"><span class="template-swatch night-swatch"></span><strong>Nightfall</strong><small>Bold & vivid</small></button>
+                  <button type="button" class="template-option" data-template="frame" aria-pressed="false"><span class="template-swatch frame-swatch"></span><strong>Gallery</strong><small>Photo first</small></button>
+                </div>
+                <div class="field-grid asset-grid">
+                  <div class="field"><label for="accent">Accent color</label><div class="color-wrap"><input id="accent" name="accent" type="color" value="#ff5a1f" /><span id="accent-value">#FF5A1F</span></div></div>
+                  <div class="field"><label for="photo">Event photo</label><input id="photo" type="file" accept="image/png,image/jpeg,image/webp" /><button class="remove-asset" type="button" data-remove-asset="photo" hidden>Remove photo</button></div>
+                  <div class="field"><label for="logo">Organizer logo</label><input id="logo" type="file" accept="image/png,image/jpeg,image/webp" /><button class="remove-asset" type="button" data-remove-asset="logo" hidden>Remove logo</button></div>
+                </div>
+                <p class="asset-note">Images stay on this device. Use your own images or ones you have permission to share.</p>
+              </div>
+              <div class="editor-bottom"><button type="button" class="text-button" id="start-fresh">Start fresh</button><span id="save-state">Saved on this device</span></div>
+            </form>
+            <aside class="preview-column" aria-label="Live design preview">
+              <div class="preview-header"><div><span class="spark" aria-hidden="true"></span> Live preview</div><span id="preview-format">Social post · 1080 × 1350</span></div>
+              <div class="preview-tabs" role="group" aria-label="Preview type">
+                <button id="preview-poster" type="button" class="active" aria-pressed="true">Poster</button>
+                <button id="preview-agenda" type="button" aria-pressed="false">Agenda</button>
+              </div>
+              <div class="canvas-stage"><canvas id="preview-canvas" width="720" height="900" role="img" aria-label="Live event design preview"></canvas></div>
+              <div class="downloads">
+                <button type="button" id="download-post" class="button button-primary">Post PNG <span aria-hidden="true">↓</span></button>
+                <button type="button" id="download-story" class="button button-soft">Story PNG <span aria-hidden="true">↓</span></button>
+                <button type="button" id="download-pdf" class="button button-dark">Poster + agenda PDF <span aria-hidden="true">↓</span></button>
+                <p>PNG: 1080 × 1350 or 1080 × 1920. PDF: A4 pages. Review every detail before sharing.</p>
+              </div>
+              <div class="backup-box"><div><strong>Keep a copy of your work</strong><span>Drafts stay in this browser. A backup lets you move to another device.</span></div><div class="backup-actions"><button type="button" id="export-backup">Export backup</button><label for="import-backup" class="import-label">Import backup</label><input id="import-backup" type="file" accept=".json,application/json" hidden /></div></div>
+              <p id="status" class="status" role="status" aria-live="polite"></p>
+            </aside>
+          </div>
+        </div>
+      </section>
+      <section class="closing shell"><span class="section-kicker">A YAWMATIC LITTLE THING</span><h2>Good moments deserve<br /><em>good design.</em></h2><a href="https://www.yawmatic.online/work">Explore more Yawmatic work <span aria-hidden="true">↗</span></a></section>
+    </main>
+    <footer class="site-footer"><div class="shell"><a class="brand" href="#top"><svg class="brand-icon" viewBox="0 0 32 32" aria-hidden="true"><circle class="brand-ring" cx="16" cy="16" r="12"/><circle cx="24.48" cy="7.52" r="1.8" fill="#FF5A1F"/><image href="/logo_y_only.png" x="10" y="8.75" width="12" height="14.5"/></svg><span>moments<span class="brand-dot">.</span></span></a><span>Made with care by Yawmatic · © <span id="year"></span></span></div></footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
